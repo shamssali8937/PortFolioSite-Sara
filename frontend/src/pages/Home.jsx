@@ -1,7 +1,7 @@
 import Section from "../components/Section";
 import GlassCard from "../components/GlassCard";
 import Magnetic from "../components/Magnetic";
-import { education, subjects, hobbies } from "../../data/dummyData";
+import { education, subjects, hobbies } from "../data/dummyData";
 
 export default function Home() {
   return (

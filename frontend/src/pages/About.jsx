@@ -4,7 +4,7 @@ import {
   skills,
   certifications,
   videoLectures,
-} from "../../data/dummyData";
+} from "../data/dummyData";
 
 import CertificateCard from "../components/CertificateCard";
 import VideoCard from "../components/VideoCard";
