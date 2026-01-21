@@ -18,7 +18,7 @@ const Layout = ({ children }) => (
         </div>
       </Toolbar>
     </AppBar>
-    <div className="pt-24">{children}</div>
+    <div className="pt-15">{children}</div>
   </div>
 );
 
