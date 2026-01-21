@@ -1,4 +1,4 @@
-import { socials } from "../data/dummyData";
+import { socials } from "../../data/dummyData";
 
 export default function Contact() {
   return (
