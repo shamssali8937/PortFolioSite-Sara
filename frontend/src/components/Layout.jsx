@@ -6,9 +6,9 @@ export default function Layout({ children }) {
     <div className="text-white">
       <AppBar position="fixed" color="transparent" elevation={0}>
         <Toolbar className="flex justify-between backdrop-blur bg-black/40 border-b border-white/10">
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1">
             <Avatar alt="sara" src="sara.jpeg" />
-            <span className="font-semibold text-indigo-300 text-[20px]">Sara Afzal</span>
+            <span className="font-semibold text-indigo-300">Sara Afzal</span>
           </div>
           <div className="space-x-2 sm:space-x-6">
             {["Home", "About", "Contact"].map((p) => (
