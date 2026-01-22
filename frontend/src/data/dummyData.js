@@ -39,22 +39,22 @@ export const socials = [
 export const certifications = [
   {
     title: "Biochemistry Certification",
-    file: "/src/assets/certificates/cert1.jpeg",
+    file: "/assets/certificates/cert1.jpeg",
     type: "image",
   },
   {
     title: "Forensic Science Workshop",
-    file: "/src/assets/certificates/cert2.jpeg",
+    file: "/assets/certificates/cert2.jpeg",
     type: "image",
   },
   {
     title: "Teaching Methodology Certificate",
-    file: "/src/assets/certificates/cert3.jpeg",
+    file: "/assets/certificates/cert3.jpeg",
     type: "image",
   },
   {
     title: "Digital Learning Tools",
-    file: "/src/assets/certificates/cert4.pdf",
+    file: "/assets/certificates/cert4.pdf",
     type: "pdf",
   },
 ];
@@ -63,18 +63,18 @@ export const certifications = [
 export const videoLectures = [
   {
     title: "Biology Basics",
-    src: "/src/assets/videos/lecture1.mp4",
+    src: "/assets/videos/lecture1.mp4",
   },
   {
     title: "Cell Structure",
-    src: "/src/assets/videos/lecture1.mp4",
+    src: "/assets/videos/lecture1.mp4",
   },
   {
     title: "Organic Chemistry Intro",
-    src: "/src/assets/videos/lecture1.mp4",
+    src: "/assets/videos/lecture1.mp4",
   },
   {
     title: "Exam Preparation",
-    src: "/src/assets/videos/lecture1.mp4",
+    src: "/assets/videos/lecture1.mp4",
   },
 ];
