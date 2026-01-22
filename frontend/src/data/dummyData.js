@@ -38,23 +38,23 @@ export const socials = [
 
 export const certifications = [
   {
-    title: "Biochemistry Certification",
-    file: "/src/assets/certificates/cert1.jpeg",
+    title: "Nanoparticle Conference Certification",
+    file: "/assets/certificates/cert1.jpeg",
     type: "image",
   },
   {
-    title: "Forensic Science Workshop",
-    file: "/src/assets/certificates/cert2.jpeg",
+    title: "Climate Change Workshop",
+    file: "/assets/certificates/cert2.jpeg",
     type: "image",
   },
   {
-    title: "Teaching Methodology Certificate",
-    file: "/src/assets/certificates/cert3.jpeg",
+    title: "Digital Marketing Certificate",
+    file: "/assets/certificates/cert3.jpeg",
     type: "image",
   },
   {
-    title: "Digital Learning Tools",
-    file: "/src/assets/certificates/cert4.pdf",
+    title: "Professional Email Writing",
+    file: "/assets/certificates/cert4.pdf",
     type: "pdf",
   },
 ];
@@ -63,18 +63,18 @@ export const certifications = [
 export const videoLectures = [
   {
     title: "Biology Basics",
-    src: "/src/assets/videos/lecture1.mp4",
+    src: "/assets/videos/lecture1.mp4",
   },
   {
     title: "Cell Structure",
-    src: "/src/assets/videos/lecture1.mp4",
+    src: "/assets/videos/lecture1.mp4",
   },
   {
     title: "Organic Chemistry Intro",
-    src: "/src/assets/videos/lecture1.mp4",
+    src: "/assets/videos/lecture1.mp4",
   },
   {
     title: "Exam Preparation",
-    src: "/src/assets/videos/lecture1.mp4",
+    src: "/assets/videos/lecture1.mp4",
   },
 ];
