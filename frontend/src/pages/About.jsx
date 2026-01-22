@@ -25,7 +25,7 @@ export default function About() {
           <h2 className="text-4xl font-bold text-indigo-400 mb-4">
             About Sara
           </h2>
-          <p className="text-gray-300 leading-relaxed mb-6">
+          <p className="text-gray-300 leading-relaxed mb-6 text-justify">
             I am a dedicated science educator focused on clarity-driven teaching,
             student engagement, and conceptual mastery. I actively create digital
             learning content and structured video lectures for modern learners.

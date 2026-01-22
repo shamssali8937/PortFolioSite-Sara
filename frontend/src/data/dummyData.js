@@ -38,22 +38,22 @@ export const socials = [
 
 export const certifications = [
   {
-    title: "Biochemistry Certification",
+    title: "Nanoparticle Conference Certification",
     file: "/assets/certificates/cert1.jpeg",
     type: "image",
   },
   {
-    title: "Forensic Science Workshop",
+    title: "Climate Change Workshop",
     file: "/assets/certificates/cert2.jpeg",
     type: "image",
   },
   {
-    title: "Teaching Methodology Certificate",
+    title: "Digital Marketing Certificate",
     file: "/assets/certificates/cert3.jpeg",
     type: "image",
   },
   {
-    title: "Digital Learning Tools",
+    title: "Professional Email Writing",
     file: "/assets/certificates/cert4.pdf",
     type: "pdf",
   },
